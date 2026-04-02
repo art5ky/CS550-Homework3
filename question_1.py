@@ -14,7 +14,7 @@ def create_adj_matrix(n, E):
 
 def calc_modularity(n, m, A, s):
     c = 1 / (4 * m)
-    k = A.sum(axis=1)
+    k = np.sum(A, axis=1)
     sum = 0
     for i in range(n):
         for j in range(n):
